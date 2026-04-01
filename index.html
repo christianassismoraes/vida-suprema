@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <link rel="manifest" href="manifest.json">
+  <meta charset="UTF-8">
+  <title>Minha Evolução</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🔥 Minha Evolução</h1>
+  <button onclick="ativarNotificacoes()">🔔 Ativar Notificações</button>
+  <p id="streak">🔥 Sequência: 0 dias</p>
+  <div class="progresso-container">
+  <div id="barraProgresso"></div>
+</div>
+
+<p id="porcentagem">0% concluído</p>
+<p id="porcentagem">0% concluído</p>
+
+<div class="progresso-container">
+  <div id="barraProgresso"></div>
+</div>
+<p id="nivel">🪖 Nível: 1</p>
+<p id="xp">⚡ XP: 0 / 100</p>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>🏋️ Treino</h2>
+      <p id="treinoStatus">Pendente</p>
+      <button onclick="marcar('treino')">Concluir</button>
+    </div>
+
+    <div class="card">
+      <h2>📚 Estudo</h2>
+      <p id="estudoStatus">Pendente</p>
+      <button onclick="marcar('estudo')">Concluir</button>
+    </div>
+
+    <div class="card">
+      <h2>🍽️ Alimentação</h2>
+      <p id="alimentacaoStatus">Pendente</p>
+      <button onclick="marcar('alimentacao')">Concluir</button>
+    </div>
+
+    <div class="card">
+      <h2>🎯 Meta</h2>
+      <input type="text" id="metaInput" placeholder="Digite sua meta">
+      <button onclick="salvarMeta()">Salvar</button>
+      <p id="metaTexto"></p>
+    </div>
+    
+    <div class="card">
+  <h2>🎯 Missão do Dia</h2>
+  <p id="missaoTexto">Carregando missão...</p>
+  <button onclick="completarMissao()">Completar Missão</button>
+</div>
+<div class="card">
+  <h2>🪖 Treino do Dia</h2>
+  <p id="treinoDia">Carregando treino...</p>
+  <button onclick="concluirTreino()">Concluir Treino</button>
+</div>
+
+<div class="card">
+  <h2>📚 Estudo do Dia</h2>
+  <p id="estudoDia">Carregando estudo...</p>
+  <button onclick="concluirEstudoDia()">Concluir Estudo</button>
+</div>
+<div class="card">
+  <h2>📊 Histórico</h2>
+  <ul id="historicoLista"></ul>
+</div>
+<div class="card">
+  <h2>📈 Evolução</h2>
+  <canvas id="grafico" width="300" height="200"></canvas>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<div class="card">
+  <h2>🧠 Assistente</h2>
+  <p id="iaTexto">Analisando seu desempenho...</p>
+  <button onclick="analisarIA()">Analisar</button>
+</div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+<audio id="somAlerta" src="https://www.soundjay.com/buttons/beep-01a.mp3"></audio>
+</html>

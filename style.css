@@ -1,0 +1,148 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg, #020617, #0f0a1a);
+  color: white;
+}
+
+/* TOPO */
+h1 {
+  text-align: center;
+  padding: 20px;
+  font-size: 26px;
+  letter-spacing: 2px;
+  color: #c084fc;
+}
+
+/* CONTAINER */
+.container {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* CARDS */
+.card {
+  background: rgba(30, 20, 50, 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(168,85,247,0.2);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 20px rgba(168,85,247,0.5);
+}
+
+/* BOTÕES */
+button {
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #a855f7, #7e22ce);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #9333ea, #6b21a8);
+}
+
+/* INPUT */
+input {
+  width: 90%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 10px;
+  background: #1e1b2e;
+  color: white;
+}
+
+/* PROGRESSO */
+.progresso-container {
+  width: 90%;
+  height: 20px;
+  background: #1e1b2e;
+  margin: 10px auto;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#barraProgresso {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #a855f7, #c084fc);
+  transition: 0.4s;
+}
+
+/* TIMER */
+#tempo {
+  font-size: 45px;
+  margin: 15px 0;
+  font-weight: bold;
+  color: #c084fc;
+}
+
+/* XP E NÍVEL */
+#nivel, #xp {
+  text-align: center;
+  font-weight: bold;
+  color: #c084fc;
+}
+
+/* STREAK */
+#streak {
+  text-align: center;
+  color: #a855f7;
+  font-weight: bold;
+}
+body::before {
+  content: "";
+  position: fixed;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(168,85,247,0.15), transparent 70%);
+  animation: moverFundo 10s linear infinite;
+  z-index: -1;
+}
+
+@keyframes moverFundo {
+  0% { transform: translate(0, 0); }
+  50% { transform: translate(-25%, -25%); }
+  100% { transform: translate(0, 0); }
+}
+button {
+  animation: pulsar 2s infinite;
+}
+
+@keyframes pulsar {
+  0% { box-shadow: 0 0 5px #a855f7; }
+  50% { box-shadow: 0 0 20px #c084fc; }
+  100% { box-shadow: 0 0 5px #a855f7; }
+}
+#barraProgresso {
+  box-shadow: 0 0 10px #a855f7, 0 0 20px #c084fc;
+}
+.card::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  position: relative;
+overflow: hidden;
+  background: linear-gradient(120deg, transparent, rgba(168,85,247,0.3), transparent);
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.card:hover::before {
+  opacity: 1;
+}
